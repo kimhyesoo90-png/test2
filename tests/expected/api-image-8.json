@@ -1,0 +1,12 @@
+{
+    "id": 8,
+    "meta": {
+        "type": "wagtailimages.Image",
+        "detail_url": "http://127.0.0.1:8000/api/v2/images/8/",
+        "tags": [],
+        "download_url": "/media/original_images/roberta_johnson.jpeg"
+    },
+    "title": "Roberta Johnson",
+    "width": 300,
+    "height": 282
+}

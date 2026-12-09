@@ -1,0 +1,67 @@
+{
+    "meta": {
+        "total_count": 30
+    },
+    "items": [
+        {
+            "id": 53,
+            "meta": {
+                "type": "breads.BreadPage",
+                "detail_url": "http://127.0.0.1:8000/api/v2/pages/53/",
+                "html_url": "http://127.0.0.1:8000/breads/bhakri/",
+                "slug": "bhakri",
+                "first_published_at": "2019-02-10T13:00:22.866000Z",
+                "locale": "en"
+            },
+            "title": "Bhakri"
+        },
+        {
+            "id": 57,
+            "meta": {
+                "type": "breads.BreadPage",
+                "detail_url": "http://127.0.0.1:8000/api/v2/pages/57/",
+                "html_url": "http://127.0.0.1:8000/breads/black-bread/",
+                "slug": "black-bread",
+                "first_published_at": "2019-02-10T13:00:23.065000Z",
+                "locale": "en"
+            },
+            "title": "Black bread"
+        },
+        {
+            "id": 59,
+            "meta": {
+                "type": "breads.BreadPage",
+                "detail_url": "http://127.0.0.1:8000/api/v2/pages/59/",
+                "html_url": "http://127.0.0.1:8000/breads/bolani/",
+                "slug": "bolani",
+                "first_published_at": "2019-02-10T13:00:23.169000Z",
+                "locale": "en"
+            },
+            "title": "Bolani"
+        },
+        {
+            "id": 63,
+            "meta": {
+                "type": "locations.LocationsIndexPage",
+                "detail_url": "http://127.0.0.1:8000/api/v2/pages/63/",
+                "html_url": "http://127.0.0.1:8000/locations/",
+                "slug": "locations",
+                "first_published_at": "2019-02-10T16:39:04.527000Z",
+                "locale": "en"
+            },
+            "title": "Locations"
+        },
+        {
+            "id": 64,
+            "meta": {
+                "type": "locations.LocationPage",
+                "detail_url": "http://127.0.0.1:8000/api/v2/pages/64/",
+                "html_url": "http://127.0.0.1:8000/locations/new-york/",
+                "slug": "new-york",
+                "first_published_at": "2019-02-10T16:39:55.909000Z",
+                "locale": "en"
+            },
+            "title": "Hof"
+        }
+    ]
+}
