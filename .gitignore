@@ -29,3 +29,4 @@ node_modules/
 bakerydemodb.*
 notes/baseline/
 notes/expected-capture/
+notes/expected-capture-scenarios/

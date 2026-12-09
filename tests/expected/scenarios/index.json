@@ -1,0 +1,495 @@
+{
+  "source": {
+    "commit": "a9022f3f3cc5c263a71e03608a12b3299d20641a",
+    "app_files_changed": [],
+    "python": "3.10.22",
+    "django": "4.0.10",
+    "wagtail": "2.16.3",
+    "fixed_now": "2022-04-11T10:00:00"
+  },
+  "scenarios": {
+    "a4-menu-dropdown": {
+      "responses": [
+        {
+          "name": "breads",
+          "method": "GET",
+          "path": "/breads/",
+          "data": null,
+          "follow": false,
+          "status": 200,
+          "location": "",
+          "content_type": "text/html; charset=utf-8",
+          "mail": [],
+          "file": "a4-menu-dropdown--breads.html"
+        }
+      ],
+      "facts": {}
+    },
+    "a14-hero-without-image": {
+      "responses": [
+        {
+          "name": "contact-us",
+          "method": "GET",
+          "path": "/contact-us/",
+          "data": null,
+          "follow": false,
+          "status": 200,
+          "location": "",
+          "content_type": "text/html; charset=utf-8",
+          "mail": [],
+          "file": "a14-hero-without-image--contact-us.html"
+        }
+      ],
+      "facts": {}
+    },
+    "a15-drafts": {
+      "responses": [
+        {
+          "name": "home",
+          "method": "GET",
+          "path": "/",
+          "data": null,
+          "follow": false,
+          "status": 200,
+          "location": "",
+          "content_type": "text/html; charset=utf-8",
+          "mail": [],
+          "file": "a15-drafts--home.html"
+        },
+        {
+          "name": "breads",
+          "method": "GET",
+          "path": "/breads/",
+          "data": null,
+          "follow": false,
+          "status": 200,
+          "location": "",
+          "content_type": "text/html; charset=utf-8",
+          "mail": [],
+          "file": "a15-drafts--breads.html"
+        },
+        {
+          "name": "blog",
+          "method": "GET",
+          "path": "/blog/",
+          "data": null,
+          "follow": false,
+          "status": 200,
+          "location": "",
+          "content_type": "text/html; charset=utf-8",
+          "mail": [],
+          "file": "a15-drafts--blog.html"
+        },
+        {
+          "name": "search-anpan",
+          "method": "GET",
+          "path": "/search/?q=anpan",
+          "data": null,
+          "follow": false,
+          "status": 200,
+          "location": "",
+          "content_type": "text/html; charset=utf-8",
+          "mail": [],
+          "file": "a15-drafts--search-anpan.html"
+        },
+        {
+          "name": "search-yeast",
+          "method": "GET",
+          "path": "/search/?q=yeast",
+          "data": null,
+          "follow": false,
+          "status": 200,
+          "location": "",
+          "content_type": "text/html; charset=utf-8",
+          "mail": [],
+          "file": "a15-drafts--search-yeast.html"
+        }
+      ],
+      "facts": {}
+    },
+    "a16-redirect": {
+      "responses": [
+        {
+          "name": "old-breads",
+          "method": "GET",
+          "path": "/old-breads",
+          "data": null,
+          "follow": false,
+          "status": 301,
+          "location": "/old-breads/",
+          "content_type": "text/html; charset=utf-8",
+          "mail": [],
+          "file": "a16-redirect--old-breads.html"
+        },
+        {
+          "name": "old-breads-slash",
+          "method": "GET",
+          "path": "/old-breads/",
+          "data": null,
+          "follow": false,
+          "status": 301,
+          "location": "/breads/",
+          "content_type": "text/html; charset=utf-8",
+          "mail": [],
+          "file": "a16-redirect--old-breads-slash.html"
+        }
+      ],
+      "facts": {}
+    },
+    "a17-editor-userbar": {
+      "responses": [
+        {
+          "name": "anpan",
+          "method": "GET",
+          "path": "/breads/anpan/",
+          "data": null,
+          "follow": false,
+          "status": 200,
+          "location": "",
+          "content_type": "text/html; charset=utf-8",
+          "mail": [],
+          "file": "a17-editor-userbar--anpan.html"
+        }
+      ],
+      "facts": {
+        "page_id": 35
+      }
+    },
+    "c2-cta-without-link": {
+      "responses": [
+        {
+          "name": "home",
+          "method": "GET",
+          "path": "/",
+          "data": null,
+          "follow": false,
+          "status": 200,
+          "location": "",
+          "content_type": "text/html; charset=utf-8",
+          "mail": [],
+          "file": "c2-cta-without-link--home.html"
+        }
+      ],
+      "facts": {}
+    },
+    "d1-more-breads": {
+      "responses": [
+        {
+          "name": "breads",
+          "method": "GET",
+          "path": "/breads/",
+          "data": null,
+          "follow": false,
+          "status": 200,
+          "location": "",
+          "content_type": "text/html; charset=utf-8",
+          "mail": [],
+          "file": "d1-more-breads--breads.html"
+        },
+        {
+          "name": "breads-page-2",
+          "method": "GET",
+          "path": "/breads/?page=2",
+          "data": null,
+          "follow": false,
+          "status": 200,
+          "location": "",
+          "content_type": "text/html; charset=utf-8",
+          "mail": [],
+          "file": "d1-more-breads--breads-page-2.html"
+        },
+        {
+          "name": "breads-page-abc",
+          "method": "GET",
+          "path": "/breads/?page=abc",
+          "data": null,
+          "follow": false,
+          "status": 200,
+          "location": "",
+          "content_type": "text/html; charset=utf-8",
+          "mail": [],
+          "file": "d1-more-breads--breads-page-abc.html"
+        },
+        {
+          "name": "breads-page-99",
+          "method": "GET",
+          "path": "/breads/?page=99",
+          "data": null,
+          "follow": false,
+          "status": 200,
+          "location": "",
+          "content_type": "text/html; charset=utf-8",
+          "mail": [],
+          "file": "d1-more-breads--breads-page-99.html"
+        },
+        {
+          "name": "search-bread",
+          "method": "GET",
+          "path": "/search/?q=bread",
+          "data": null,
+          "follow": false,
+          "status": 200,
+          "location": "",
+          "content_type": "text/html; charset=utf-8",
+          "mail": [],
+          "file": "d1-more-breads--search-bread.html"
+        },
+        {
+          "name": "search-bread-page-2",
+          "method": "GET",
+          "path": "/search/?q=bread&page=2",
+          "data": null,
+          "follow": false,
+          "status": 200,
+          "location": "",
+          "content_type": "text/html; charset=utf-8",
+          "mail": [],
+          "file": "d1-more-breads--search-bread-page-2.html"
+        }
+      ],
+      "facts": {}
+    },
+    "d4-bread-ingredients": {
+      "responses": [
+        {
+          "name": "anpan",
+          "method": "GET",
+          "path": "/breads/anpan/",
+          "data": null,
+          "follow": false,
+          "status": 200,
+          "location": "",
+          "content_type": "text/html; charset=utf-8",
+          "mail": [],
+          "file": "d4-bread-ingredients--anpan.html"
+        }
+      ],
+      "facts": {}
+    },
+    "e8-blog-without-posts": {
+      "responses": [
+        {
+          "name": "blog",
+          "method": "GET",
+          "path": "/blog/",
+          "data": null,
+          "follow": false,
+          "status": 200,
+          "location": "",
+          "content_type": "text/html; charset=utf-8",
+          "mail": [],
+          "file": "e8-blog-without-posts--blog.html"
+        }
+      ],
+      "facts": {}
+    },
+    "i4-bad-email": {
+      "responses": [
+        {
+          "name": "contact-bad-email",
+          "method": "POST",
+          "path": "/contact-us/",
+          "data": {
+            "subject": "Test subject",
+            "your_name": "Test Person",
+            "your_email": "not-an-email",
+            "purpose": "Comment",
+            "body": "Test message body"
+          },
+          "follow": false,
+          "status": 200,
+          "location": "",
+          "content_type": "text/html; charset=utf-8",
+          "mail": [],
+          "file": "i4-bad-email--contact-bad-email.html"
+        }
+      ],
+      "facts": {}
+    },
+    "i5-csrf": {
+      "responses": [
+        {
+          "name": "contact-no-csrf",
+          "method": "POST",
+          "path": "/contact-us/",
+          "data": {
+            "subject": "Test subject",
+            "your_name": "Test Person",
+            "your_email": "person@example.com",
+            "purpose": "Comment",
+            "body": "Test message body"
+          },
+          "follow": false,
+          "status": 403,
+          "location": "",
+          "content_type": "text/html",
+          "mail": [],
+          "file": "i5-csrf--contact-no-csrf.html"
+        }
+      ],
+      "facts": {
+        "submissions_added": 0,
+        "mails_sent": 0
+      }
+    },
+    "i7-submission-saved": {
+      "responses": [
+        {
+          "name": "contact-ok",
+          "method": "POST",
+          "path": "/contact-us/",
+          "data": {
+            "subject": "Test subject",
+            "your_name": "Test Person",
+            "your_email": "person@example.com",
+            "purpose": "Comment",
+            "body": "Test message body"
+          },
+          "follow": false,
+          "status": 200,
+          "location": "",
+          "content_type": "text/html; charset=utf-8",
+          "mail": [
+            {
+              "subject": "Contact message from Wagtail Demo site",
+              "from": "you@example.com",
+              "to": [
+                "us@example.com"
+              ],
+              "body": "Subject: Test subject\nYour Name: Test Person\nYour Email: person@example.com\nPurpose: Comment\nBody: Test message body"
+            }
+          ],
+          "file": "i7-submission-saved--contact-ok.html"
+        }
+      ],
+      "facts": {
+        "submissions_added": 1,
+        "saved_form_data": {
+          "subject": "Test subject",
+          "your_name": "Test Person",
+          "your_email": "person@example.com",
+          "purpose": "Comment",
+          "body": "Test message body"
+        }
+      }
+    },
+    "j1-heading-sizes": {
+      "responses": [
+        {
+          "name": "wild-yeast",
+          "method": "GET",
+          "path": "/blog/wild-yeast/",
+          "data": null,
+          "follow": false,
+          "status": 200,
+          "location": "",
+          "content_type": "text/html; charset=utf-8",
+          "mail": [],
+          "file": "j1-heading-sizes--wild-yeast.html"
+        }
+      ],
+      "facts": {}
+    },
+    "k2-location-label": {
+      "responses": [
+        {
+          "name": "search-vik",
+          "method": "GET",
+          "path": "/search/?q=vik",
+          "data": null,
+          "follow": false,
+          "status": 200,
+          "location": "",
+          "content_type": "text/html; charset=utf-8",
+          "mail": [],
+          "file": "k2-location-label--search-vik.html"
+        }
+      ],
+      "facts": {}
+    },
+    "k3-search-description": {
+      "responses": [
+        {
+          "name": "search-yeast",
+          "method": "GET",
+          "path": "/search/?q=yeast",
+          "data": null,
+          "follow": false,
+          "status": 200,
+          "location": "",
+          "content_type": "text/html; charset=utf-8",
+          "mail": [],
+          "file": "k3-search-description--search-yeast.html"
+        }
+      ],
+      "facts": {}
+    },
+    "k6-search-hits": {
+      "responses": [
+        {
+          "name": "search-bread-1",
+          "method": "GET",
+          "path": "/search/?q=bread",
+          "data": null,
+          "follow": false,
+          "status": 200,
+          "location": "",
+          "content_type": "text/html; charset=utf-8",
+          "mail": [],
+          "file": "k6-search-hits--search-bread-1.html"
+        },
+        {
+          "name": "search-bread-2",
+          "method": "GET",
+          "path": "/search/?q=bread",
+          "data": null,
+          "follow": false,
+          "status": 200,
+          "location": "",
+          "content_type": "text/html; charset=utf-8",
+          "mail": [],
+          "file": "k6-search-hits--search-bread-2.html"
+        }
+      ],
+      "facts": {
+        "bread_hits_added": 2
+      }
+    },
+    "l13-document": {
+      "responses": [
+        {
+          "name": "document",
+          "method": "GET",
+          "path": "/documents/1/test-document.txt",
+          "data": null,
+          "follow": false,
+          "status": 200,
+          "location": "",
+          "content_type": "text/plain",
+          "mail": [],
+          "file": "l13-document--document.txt"
+        }
+      ],
+      "facts": {
+        "document_url": "/documents/1/test-document.txt"
+      }
+    },
+    "m3-server-error": {
+      "responses": [
+        {
+          "name": "server-error",
+          "method": "GET",
+          "path": "/boom/",
+          "data": null,
+          "follow": false,
+          "status": 500,
+          "location": "",
+          "content_type": "text/html; charset=utf-8",
+          "mail": [],
+          "file": "m3-server-error--server-error.html"
+        }
+      ],
+      "facts": {}
+    }
+  }
+}
